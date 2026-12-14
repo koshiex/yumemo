@@ -1,0 +1,577 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6686BC3283957FD41C9DE12B /* PhoneSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F19B5E8CDEE47E02912AEE7 /* PhoneSystem.swift */; };
+		81473B184477F4CC9D58A550 /* ZXingCpp in Frameworks */ = {isa = PBXBuildFile; productRef = 4E736BFD130D6E3849D8ADEF /* ZXingCpp */; };
+		8AD5A43E6E91C082D1061303 /* ReaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D17AC5D406FA25408DCA2E8B /* ReaderTests.swift */; };
+		9C800524F4D6D0B802C112F4 /* NavigationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85C52D88ECD17797CB9DF9F9 /* NavigationTests.swift */; };
+		BE53A158850803615761DF08 /* ImageReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 641F35E7C93D2B214A4CDB40 /* ImageReader.swift */; };
+		C83579C3E489F12197DFBECB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A1CEDB06B6A4B24E292617D /* AppDelegate.swift */; };
+		EF6E59E0F3CEEF6E4F7A6866 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 995794041F34695F31097DE9 /* Assets.xcassets */; };
+		FC7855298DFF407EFC62E2FC /* Cameras.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71F32CE8BCD122743572C97E /* Cameras.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9CAE4879B631C5901BDFA070 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D1DD75D4E3E2948C758AFA04 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BA5AC9540E62FDCD37DE6350;
+			remoteInfo = Yumemo;
+		};
+		A1D411BE1D750D8A0E3DAE04 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D1DD75D4E3E2948C758AFA04 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BA5AC9540E62FDCD37DE6350;
+			remoteInfo = Yumemo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		16FEB5E2CE0E3E76B494CFFF /* Yumemo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Yumemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F19B5E8CDEE47E02912AEE7 /* PhoneSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneSystem.swift; sourceTree = "<group>"; };
+		641F35E7C93D2B214A4CDB40 /* ImageReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageReader.swift; sourceTree = "<group>"; };
+		71F32CE8BCD122743572C97E /* Cameras.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cameras.swift; sourceTree = "<group>"; };
+		73D39C8F98BA069958410472 /* YumemoTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = YumemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		85C52D88ECD17797CB9DF9F9 /* NavigationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationTests.swift; sourceTree = "<group>"; };
+		995794041F34695F31097DE9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9A1CEDB06B6A4B24E292617D /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C683934F69988DBF83B288F1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D17AC5D406FA25408DCA2E8B /* ReaderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderTests.swift; sourceTree = "<group>"; };
+		F0F8EEC0550C02FFB6E9A272 /* YumemoUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = YumemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BA4ADF0BD8D009EEF5152C41 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81473B184477F4CC9D58A550 /* ZXingCpp in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		057986BD4E60AB8BD4564684 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				16FEB5E2CE0E3E76B494CFFF /* Yumemo.app */,
+				73D39C8F98BA069958410472 /* YumemoTests.xctest */,
+				F0F8EEC0550C02FFB6E9A272 /* YumemoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		58924A193646F2CE9A998E5A /* YumemoUITests */ = {
+			isa = PBXGroup;
+			children = (
+				85C52D88ECD17797CB9DF9F9 /* NavigationTests.swift */,
+			);
+			path = YumemoUITests;
+			sourceTree = "<group>";
+		};
+		744A1294D165F61254277AB5 /* Yumemo */ = {
+			isa = PBXGroup;
+			children = (
+				9A1CEDB06B6A4B24E292617D /* AppDelegate.swift */,
+				995794041F34695F31097DE9 /* Assets.xcassets */,
+				71F32CE8BCD122743572C97E /* Cameras.swift */,
+				641F35E7C93D2B214A4CDB40 /* ImageReader.swift */,
+				C683934F69988DBF83B288F1 /* Info.plist */,
+				3F19B5E8CDEE47E02912AEE7 /* PhoneSystem.swift */,
+			);
+			path = Yumemo;
+			sourceTree = "<group>";
+		};
+		CD154AE7625AE2A25C738BD3 /* YumemoTests */ = {
+			isa = PBXGroup;
+			children = (
+				D17AC5D406FA25408DCA2E8B /* ReaderTests.swift */,
+			);
+			path = YumemoTests;
+			sourceTree = "<group>";
+		};
+		F92DECED8FD71A17481DEFCF = {
+			isa = PBXGroup;
+			children = (
+				744A1294D165F61254277AB5 /* Yumemo */,
+				CD154AE7625AE2A25C738BD3 /* YumemoTests */,
+				58924A193646F2CE9A998E5A /* YumemoUITests */,
+				057986BD4E60AB8BD4564684 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5ADCBB2D40C7F9D1F290EA3D /* YumemoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DFE631EB0C111358156077F3 /* Build configuration list for PBXNativeTarget "YumemoUITests" */;
+			buildPhases = (
+				FBB2CE18C10CBC92D1978AD4 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4EB22A0D23436B35640B6B69 /* PBXTargetDependency */,
+			);
+			name = YumemoUITests;
+			packageProductDependencies = (
+			);
+			productName = YumemoUITests;
+			productReference = F0F8EEC0550C02FFB6E9A272 /* YumemoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		8F52012AC75329C8BE8BA739 /* YumemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 735EE1A36C0E5B9A46E6A127 /* Build configuration list for PBXNativeTarget "YumemoTests" */;
+			buildPhases = (
+				AFF307816D9C02565411505D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				088E666DB2A25E6111362C4B /* PBXTargetDependency */,
+			);
+			name = YumemoTests;
+			packageProductDependencies = (
+			);
+			productName = YumemoTests;
+			productReference = 73D39C8F98BA069958410472 /* YumemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BA5AC9540E62FDCD37DE6350 /* Yumemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 32F2347C68CEF395866C153E /* Build configuration list for PBXNativeTarget "Yumemo" */;
+			buildPhases = (
+				C16FA8DD27227ACD306194AB /* Assemble Kotlin and resources */,
+				406BDBA790569C8AF6A8C7D5 /* Sources */,
+				88E62888ED4EBE83640C5636 /* Resources */,
+				BA4ADF0BD8D009EEF5152C41 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Yumemo;
+			packageProductDependencies = (
+				4E736BFD130D6E3849D8ADEF /* ZXingCpp */,
+			);
+			productName = Yumemo;
+			productReference = 16FEB5E2CE0E3E76B494CFFF /* Yumemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D1DD75D4E3E2948C758AFA04 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					5ADCBB2D40C7F9D1F290EA3D = {
+						TestTargetID = BA5AC9540E62FDCD37DE6350;
+					};
+				};
+			};
+			buildConfigurationList = 727F00089468AAE82795E1BD /* Build configuration list for PBXProject "Yumemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F92DECED8FD71A17481DEFCF;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				20C0B452DDFA91697BEAEB5E /* XCRemoteSwiftPackageReference "zxing-cpp" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 057986BD4E60AB8BD4564684 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BA5AC9540E62FDCD37DE6350 /* Yumemo */,
+				8F52012AC75329C8BE8BA739 /* YumemoTests */,
+				5ADCBB2D40C7F9D1F290EA3D /* YumemoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		88E62888ED4EBE83640C5636 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EF6E59E0F3CEEF6E4F7A6866 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		C16FA8DD27227ACD306194AB /* Assemble Kotlin and resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Assemble Kotlin and resources";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\ncd \"$SRCROOT/..\"\nif [ -z \"$JAVA_HOME\" ] && [ -d /opt/homebrew/opt/openjdk@21 ]; then export JAVA_HOME=/opt/homebrew/opt/openjdk@21; fi\n./gradlew :app:embedAndSignAppleFrameworkForXcode\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		406BDBA790569C8AF6A8C7D5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C83579C3E489F12197DFBECB /* AppDelegate.swift in Sources */,
+				FC7855298DFF407EFC62E2FC /* Cameras.swift in Sources */,
+				BE53A158850803615761DF08 /* ImageReader.swift in Sources */,
+				6686BC3283957FD41C9DE12B /* PhoneSystem.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFF307816D9C02565411505D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8AD5A43E6E91C082D1061303 /* ReaderTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FBB2CE18C10CBC92D1978AD4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C800524F4D6D0B802C112F4 /* NavigationTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		088E666DB2A25E6111362C4B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BA5AC9540E62FDCD37DE6350 /* Yumemo */;
+			targetProxy = 9CAE4879B631C5901BDFA070 /* PBXContainerItemProxy */;
+		};
+		4EB22A0D23436B35640B6B69 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BA5AC9540E62FDCD37DE6350 /* Yumemo */;
+			targetProxy = A1D411BE1D750D8A0E3DAE04 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		01293C51C4681B56C08D4642 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				FRAMEWORK_SEARCH_PATHS = "$(inherited) $(SRCROOT)/../app/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)";
+				INFOPLIST_FILE = Yumemo/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = "$(inherited) -framework YumemoKit -lsqlite3 -lc++";
+				PRODUCT_BUNDLE_IDENTIFIER = io.yumemo.mobile;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		01ACEDA7D90F6D52F63D3BDA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				FRAMEWORK_SEARCH_PATHS = "$(inherited) $(SRCROOT)/../app/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)";
+				INFOPLIST_FILE = Yumemo/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = "$(inherited) -framework YumemoKit -lsqlite3 -lc++";
+				PRODUCT_BUNDLE_IDENTIFIER = io.yumemo.mobile;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		458F610FC5C9BD121FCA2EDE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.yumemo.mobile.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Yumemo;
+			};
+			name = Debug;
+		};
+		5E65DAF21443051CF88ADD40 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				FRAMEWORK_SEARCH_PATHS = "$(inherited) $(SRCROOT)/../app/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.yumemo.mobile.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Yumemo.app/Yumemo";
+			};
+			name = Release;
+		};
+		C4DF9A8E591506E7D005D126 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.yumemo.mobile.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Yumemo;
+			};
+			name = Release;
+		};
+		E0504468292DFDF6EF83A7A1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F4A008F1CCD90FC26E5CBE09 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FAF50BE7A5554E6E443FC98F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				FRAMEWORK_SEARCH_PATHS = "$(inherited) $(SRCROOT)/../app/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.yumemo.mobile.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Yumemo.app/Yumemo";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		32F2347C68CEF395866C153E /* Build configuration list for PBXNativeTarget "Yumemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				01293C51C4681B56C08D4642 /* Debug */,
+				01ACEDA7D90F6D52F63D3BDA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		727F00089468AAE82795E1BD /* Build configuration list for PBXProject "Yumemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4A008F1CCD90FC26E5CBE09 /* Debug */,
+				E0504468292DFDF6EF83A7A1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		735EE1A36C0E5B9A46E6A127 /* Build configuration list for PBXNativeTarget "YumemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAF50BE7A5554E6E443FC98F /* Debug */,
+				5E65DAF21443051CF88ADD40 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DFE631EB0C111358156077F3 /* Build configuration list for PBXNativeTarget "YumemoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				458F610FC5C9BD121FCA2EDE /* Debug */,
+				C4DF9A8E591506E7D005D126 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		20C0B452DDFA91697BEAEB5E /* XCRemoteSwiftPackageReference "zxing-cpp" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/zxing-cpp/zxing-cpp.git";
+			requirement = {
+				kind = exactVersion;
+				version = 3.2.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4E736BFD130D6E3849D8ADEF /* ZXingCpp */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 20C0B452DDFA91697BEAEB5E /* XCRemoteSwiftPackageReference "zxing-cpp" */;
+			productName = ZXingCpp;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D1DD75D4E3E2948C758AFA04 /* Project object */;
+}

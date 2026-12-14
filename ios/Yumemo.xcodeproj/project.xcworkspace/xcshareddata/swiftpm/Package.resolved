@@ -1,0 +1,15 @@
+{
+  "originHash" : "f2c8800445b99182abd8120109750e8bd829d4dee8e148d984c96cab8e94a88a",
+  "pins" : [
+    {
+      "identity" : "zxing-cpp",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/zxing-cpp/zxing-cpp.git",
+      "state" : {
+        "revision" : "16f1d281f280700abb73ea14b16f6af197a98a09",
+        "version" : "3.2.2"
+      }
+    }
+  ],
+  "version" : 3
+}
